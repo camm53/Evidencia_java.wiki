@@ -46,7 +46,7 @@ Configure la variable de entorno JAVA_HOME para apuntar al directorio de instala
 ## Ejecutar el programa
 
 1. Clonar el repositorio desde GitHub:
-_git clone https://github.com/camm53/Evidencia_java.git_
+`git clone https://github.com/camm53/Evidencia_java.git`
 
 
 2. Importar el proyecto en tu IDE.
@@ -60,36 +60,36 @@ _git clone https://github.com/camm53/Evidencia_java.git_
 
 * En el IDE, busca la clase ClinicaApp y ejecútala.
 * En la línea de comandos, navega al directorio del proyecto y ejecuta:
-_javac *.java_
-_java ClinicaApp_
+`javac *.java`
+`java ClinicaApp`
 
 
-Crear un archivo JAR ejecutable
+## Crear un archivo JAR ejecutable
 Un archivo JAR (Java Archive) es un paquete de archivos comprimidos que contiene todo el código fuente, las bibliotecas y los recursos necesarios para ejecutar una aplicación Java.
 
-Compila todos los archivos .java del proyecto:
-Copy codejavac *.java
+1. Compila todos los archivos .java del proyecto:
+`javac *.java`
 
-Crea un archivo manifest.txt con el siguiente contenido:
-Copy codeMain-Class: ClinicaApp
+2. Crea un archivo manifest.txt con el siguiente contenido:
+`Main-Class: ClinicaApp`
 
-Crea el archivo JAR ejecutable:
-Copy codejar cvfm ClinicaApp.jar manifest.txt *.class
+3. Crea el archivo JAR ejecutable:
+`jar cvfm ClinicaApp.jar manifest.txt *.class`
 
-Ejecuta el archivo JAR:
-Copy codejava -jar ClinicaApp.jar
+4. Ejecuta el archivo JAR:
+`java -jar ClinicaApp.jar`
 
 
-Estructura del proyecto
+## Estructura del proyecto
 
-src/: Contiene todos los archivos fuente Java.
-README.md: Archivo de documentación general del proyecto.
+* src/: Contiene todos los archivos fuente Java.
+* README.md: Archivo de documentación general del proyecto.
 
-Paquetes y clases principales
+## Paquetes y clases principales
 
-ClinicaApp: Clase principal que contiene el método main y maneja la lógica principal del programa.
-DatabaseManager: Maneja la conexión a la base de datos MySQL y la creación de la base de datos y las tablas necesarias.
-AdminManager: Maneja las operaciones CRUD relacionadas con los administradores del sistema.
-CitaManager: Maneja las operaciones CRUD relacionadas con las citas médicas.
-PacienteManager: Maneja las operaciones CRUD relacionadas con los pacientes.
-DoctorManager: Maneja las operaciones CRUD relacionadas con los doctores.
+* ClinicaApp: Clase principal que contiene el método main y maneja la lógica principal del programa.
+* DatabaseManager: Maneja la conexión a la base de datos MySQL y la creación de la base de datos y las tablas necesarias.
+* AdminManager: Maneja las operaciones CRUD relacionadas con los administradores del sistema.
+* CitaManager: Maneja las operaciones CRUD relacionadas con las citas médicas.
+* PacienteManager: Maneja las operaciones CRUD relacionadas con los pacientes.
+* DoctorManager: Maneja las operaciones CRUD relacionadas con los doctores.
