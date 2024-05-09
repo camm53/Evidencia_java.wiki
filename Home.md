@@ -11,9 +11,9 @@ Descripción cada una de las clases incluidas, su propósito y descripción de
 ### ClinicaApp
 * Propósito: Esta es la clase principal que contiene el método main y maneja la lógica principal del programa.
 * Variables:
-* *  conn: Objeto Connection para la conexión a la base de datos MySQL.
-* * stmt: Objeto Statement para ejecutar consultas SQL.
-* * scanner: Objeto Scanner para leer la entrada del usuario.
+  * conn: Objeto Connection para la conexión a la base de datos MySQL.
+  * stmt: Objeto Statement para ejecutar consultas SQL.
+  * scanner: Objeto Scanner para leer la entrada del usuario.
 * Métodos:
 * main(String[] args): Método principal que se ejecuta al iniciar el programa. Establece la conexión con la base de datos, crea la base de datos y las tablas si no existen, inicia la sesión del administrador y muestra el menú principal.
 * displayMenu(): Imprime el menú principal con las opciones disponibles.
