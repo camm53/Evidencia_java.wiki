@@ -6,6 +6,7 @@ Funciona como un sistema integral que permite:
 * Registrar nuevos doctores, indicando su nombre y especialidad.
 * Programar citas entre pacientes y doctores, especificando la fecha y hora.
 * Administrar usuarios con privilegios de administrador, lo que incluye la creación, lectura, actualización y eliminación de registros.
+
 En resumen, “ClinicaApp” ofrece una solución completa para la gestión de una clínica médica, permitiendo a los usuarios llevar un control detallado de los pacientes, doctores, citas y administradores, contribuyendo así a una administración más efectiva y eficiente de la clínica.
 
 
