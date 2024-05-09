@@ -2,7 +2,9 @@
 ## Acerca de
 Este proyecto es una aplicación de escritorio desarrollada en Java que permite la gestión de citas médicas en un consultorio. Ofrece funcionalidades para dar de alta doctores y pacientes, crear citas y relacionarlas con un doctor y un paciente específicos. Además, cuenta con un sistema de control de acceso mediante administradores.
 
-# Diagrama de flujo:
+## Diagrama de flujo:
+
+![diagrama de flujo java evidencia](https://github.com/camm53/Evidencia_java/assets/117491792/37d47c5e-28e0-4beb-97de-346c2311cc2a)
 
 
 Descripción cada una de las clases incluidas, su propósito y descripción de sus métodos y variables
