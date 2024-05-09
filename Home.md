@@ -19,50 +19,49 @@ Descargue e instale el JDK desde el sitio oficial de Oracle: https://www.oracle.
 Configure la variable de entorno JAVA_HOME para apuntar al directorio de instalación del JDK.
 
 
-MySQL Server
+### MySQL Server
 
-Descargue e instale MySQL Server desde el sitio oficial: https://dev.mysql.com/downloads/mysql/
-Durante la instalación, configure una contraseña de root para acceder al servidor MySQL.
-
-
-Conector JDBC para MySQL
-
-Descargue el conector JDBC para MySQL desde el sitio oficial: https://dev.mysql.com/downloads/connector/j/
-Coloque el archivo JAR del conector en el directorio de bibliotecas del proyecto.
+* Descargue e instale MySQL Server desde el sitio oficial: https://dev.mysql.com/downloads/mysql/
+* Durante la instalación, configure una contraseña de root para acceder al servidor MySQL.
 
 
-Entorno de Desarrollo Integrado (IDE)
+### Conector JDBC para MySQL
 
-Descargue e instale su IDE preferido (IntelliJ IDEA, Eclipse o NetBeans).
-Configure el IDE para trabajar con Java y el sistema de control de versiones Git.
-
-
-Sistema de Control de Versiones Git
-
-Descargue e instale Git desde el sitio oficial: https://git-scm.com/downloads
+* Descargue el conector JDBC para MySQL desde el sitio oficial: https://dev.mysql.com/downloads/connector/j/
+* Coloque el archivo JAR del conector en el directorio de bibliotecas del proyecto.
 
 
+### Entorno de Desarrollo Integrado (IDE)
 
-Ejecutar el programa
-
-Clonar el repositorio desde GitHub:
-Copy codegit clone https://github.com/tu-usuario/nombre-repositorio.git
-
-Importar el proyecto en tu IDE.
-Configurar la conexión a la base de datos MySQL:
-
-Crea una nueva base de datos en MySQL.
-Actualiza las credenciales de conexión en el archivo DatabaseManager.java con los detalles de tu base de datos.
+* Descargue e instale su IDE preferido (IntelliJ IDEA, Eclipse o NetBeans).
+* Configure el IDE para trabajar con Java y el sistema de control de versiones Git.
 
 
-Compilar y ejecutar el programa desde el IDE o la línea de comandos:
+### Sistema de Control de Versiones Git
 
-En el IDE, busca la clase ClinicaApp y ejecútala.
-En la línea de comandos, navega al directorio del proyecto y ejecuta:
-Copy codejavac *.java
-java ClinicaApp
+* Descargue e instale Git desde el sitio oficial: https://git-scm.com/downloads
 
 
+
+## Ejecutar el programa
+
+1. Clonar el repositorio desde GitHub:
+_git clone https://github.com/camm53/Evidencia_java.git_
+
+
+2. Importar el proyecto en tu IDE.
+3. Configurar la conexión a la base de datos MySQL:
+
+* Crea una nueva base de datos en MySQL.
+* Actualiza las credenciales de conexión en el archivo DatabaseManager.java con los detalles de tu base de datos.
+
+
+4. Compilar y ejecutar el programa desde el IDE o la línea de comandos:
+
+* En el IDE, busca la clase ClinicaApp y ejecútala.
+* En la línea de comandos, navega al directorio del proyecto y ejecuta:
+_javac *.java_
+_java ClinicaApp_
 
 
 Crear un archivo JAR ejecutable
