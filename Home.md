@@ -1,6 +1,73 @@
 # Sistema de Administración de Citas
 ## Acerca de
 Este proyecto es una aplicación de escritorio desarrollada en Java que permite la gestión de citas médicas en un consultorio. Ofrece funcionalidades para dar de alta doctores y pacientes, crear citas y relacionarlas con un doctor y un paciente específicos. Además, cuenta con un sistema de control de acceso mediante administradores.
+
+# Diagrama de flujo:
+
+
+Descripción cada una de las clases incluidas, su propósito y descripción de sus métodos y variables
+
+
+### ClinicaApp
+* Propósito: Esta es la clase principal que contiene el método main y maneja la lógica principal del programa.
+* Variables:
+* *  conn: Objeto Connection para la conexión a la base de datos MySQL.
+* * stmt: Objeto Statement para ejecutar consultas SQL.
+* * scanner: Objeto Scanner para leer la entrada del usuario.
+* Métodos:
+* main(String[] args): Método principal que se ejecuta al iniciar el programa. Establece la conexión con la base de datos, crea la base de datos y las tablas si no existen, inicia la sesión del administrador y muestra el menú principal.
+* displayMenu(): Imprime el menú principal con las opciones disponibles.
+CitaManager
+Propósito: Esta clase maneja las operaciones CRUD (Crear, Leer, Actualizar, Eliminar) relacionadas con las citas médicas.
+Variables:
+scanner: Objeto Scanner para leer la entrada del usuario.
+Métodos:
+createCita(): Permite al usuario crear una nueva cita ingresando los IDs del paciente y del doctor, la fecha y la hora.
+readCitas(): Muestra todas las citas existentes en la base de datos, incluyendo información del paciente y del doctor.
+updateCita(): Permite al usuario actualizar una cita existente ingresando su ID y los nuevos datos (ID del paciente, ID del doctor, fecha y hora).
+deleteCita(): Permite al usuario eliminar una cita existente ingresando su ID.
+DatabaseManager
+Propósito: Esta clase maneja la conexión a la base de datos MySQL y la creación de la base de datos y las tablas necesarias.
+Variables:
+DB_URL: URL de la base de datos MySQL.
+DB_NAME: Nombre de la base de datos.
+conn: Objeto Connection para la conexión a la base de datos MySQL.
+stmt: Objeto Statement para ejecutar consultas SQL.
+Métodos:
+connectToDatabase(): Establece la conexión con la base de datos MySQL.
+checkDatabaseExists(): Verifica si la base de datos especificada existe.
+createDatabaseAndTables(boolean existe): Crea la base de datos y las tablas necesarias si no existen. Además, inserta datos predeterminados si la base de datos está vacía.
+closeResources(): Cierra los recursos (conexión y objetos Statement) utilizados.
+AdminManager
+Propósito: Esta clase maneja las operaciones CRUD relacionadas con los administradores del sistema.
+Variables:
+scanner: Objeto Scanner para leer la entrada del usuario.
+Métodos:
+loginAdmin(): Permite al usuario iniciar sesión como administrador ingresando un nombre de usuario y contraseña válidos.
+createAdmin(): Permite al usuario crear un nuevo administrador ingresando un nombre de usuario y una contraseña.
+readAdmins(): Muestra todos los administradores existentes en la base de datos.
+updateAdmin(): Permite al usuario actualizar un administrador existente ingresando su ID y los nuevos datos (nombre de usuario y contraseña).
+deleteAdmin(): Permite al usuario eliminar un administrador existente ingresando su ID.
+DoctorManager
+Propósito: Esta clase maneja las operaciones CRUD relacionadas con los doctores del sistema.
+Variables:
+scanner: Objeto Scanner para leer la entrada del usuario.
+Métodos:
+createDoctor(): Permite al usuario crear un nuevo doctor ingresando su nombre y especialidad.
+readDoctores(): Muestra todos los doctores existentes en la base de datos.
+updateDoctor(): Permite al usuario actualizar un doctor existente ingresando su ID y los nuevos datos (nombre y especialidad).
+deleteDoctor(): Permite al usuario eliminar un doctor existente ingresando su ID. Además, elimina todas las citas asociadas a ese doctor.
+PacienteManager
+Propósito: Esta clase maneja las operaciones CRUD relacionadas con los pacientes del sistema.
+Variables:
+scanner: Objeto Scanner para leer la entrada del usuario.
+Métodos:
+createPaciente(): Permite al usuario crear un nuevo paciente ingresando su nombre, edad y dirección.
+readPacientes(): Muestra todos los pacientes existentes en la base de datos.
+updatePaciente(): Permite al usuario actualizar un paciente existente ingresando su ID y los nuevos datos (nombre, edad y dirección).
+deletePaciente(): Permite al usuario eliminar un paciente existente ingresando su ID. Además, elimina todas las citas asociadas a ese paciente.
+
+
 # Guías
 ## Configurar el entorno de desarrollo
 Requisitos previos
