@@ -1,6 +1,13 @@
 # Sistema de Administración de Citas
 ## Acerca de
-Este proyecto es una aplicación de escritorio desarrollada en Java que permite la gestión de citas médicas en un consultorio. Ofrece funcionalidades para dar de alta doctores y pacientes, crear citas y relacionarlas con un doctor y un paciente específicos. Además, cuenta con un sistema de control de acceso mediante administradores.
+La aplicación “ClinicaApp” tiene como propósito principal facilitar la gestión de una clínica médica. Con ella, los usuarios pueden realizar diversas operaciones relacionadas con pacientes, doctores, citas y administradores de manera eficiente y organizada.
+Funciona como un sistema integral que permite:
+* Registrar nuevos pacientes en la base de datos, incluyendo su nombre, edad y dirección.
+* Registrar nuevos doctores, indicando su nombre y especialidad.
+* Programar citas entre pacientes y doctores, especificando la fecha y hora.
+* Administrar usuarios con privilegios de administrador, lo que incluye la creación, lectura, actualización y eliminación de registros.
+En resumen, “ClinicaApp” ofrece una solución completa para la gestión de una clínica médica, permitiendo a los usuarios llevar un control detallado de los pacientes, doctores, citas y administradores, contribuyendo así a una administración más efectiva y eficiente de la clínica.
+
 
 ## Diagrama de flujo:
 
